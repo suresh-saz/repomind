@@ -189,5 +189,4 @@ Fusing weak vectors made results worse, so hybrid now ignores hashed vectors. **
 - Label more questions on more repositories, and measure call-edge precision against hand-checked edges.
 
 **How to describe it honestly:** "Built a repository-analysis assistant using Python AST call graphs, hybrid retrieval, a LangGraph workflow and approval-gated sandboxed testing." Quote only numbers you have measured yourself.
-#   r e p o m i n d  
- 
+#
