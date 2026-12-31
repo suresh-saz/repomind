@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+pyjwt
+python-multipart
+httpx
+qdrant-client
+langgraph
+pytest
+python-dotenv
+tree-sitter
+tree-sitter-java
+tree-sitter-javascript
+tree-sitter-typescript
